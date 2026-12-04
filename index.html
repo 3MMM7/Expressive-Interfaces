@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seen at 3 am</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="viewport">
+    <div id="world">
+      <main id="stage">
+        <div class="phone" id="phone">
+          <div class="status">
+            <div>
+              <p class="city">Mississauga</p>
+              <p class="time" id="timeHere">6:40 am</p>
+            </div>
+            <p class="state" id="stateHere">just woke up</p>
+          </div>
+          <p class="away">Lahore <span id="timeThere">4:40 pm</span> <span id="stateThere">awake</span></p>
+          <div class="chat-head">
+            <p class="group-name">Family</p>
+            <p class="members" id="members">Ammi, Abbu, Khala, Hamza, Sana, You</p>
+          </div>
+          <div class="chat" id="chat"></div>
+          <div id="replies"></div>
+          <div id="facedown">
+            <p class="fd-time" id="fdTime">3:00 am</p>
+            <p id="notif">0 new messages</p>
+            <button id="peek">Check your phone</button>
+          </div>
+        </div>
+      </main>
+      <section class="panel" id="panel-0">
+        <div class="words">
+          <p class="sky-label">6:40 am<span>Waking up</span></p>
+          <p class="caption">6:40 am and the chat has been going all night.</p>
+        </div>
+        <div class="phone ghost" id="ghost-0"></div>
+      </section>
+      <section class="panel" id="panel-1">
+        <div class="words">
+          <p class="sky-label">1:00 pm<span>Lunch</span></p>
+          <p class="caption">1 pm. You're on lunch, they're getting ready for bed.</p>
+        </div>
+        <div class="phone ghost" id="ghost-1"></div>
+      </section>
+      <section class="panel" id="panel-2">
+        <div class="words">
+          <p class="sky-label">11:00 pm<span>Bedtime</span></p>
+          <p class="caption">11 pm. You're about to crash and they're just waking up.</p>
+        </div>
+        <div class="phone ghost" id="ghost-2"></div>
+      </section>
+      <section class="panel" id="panel-3">
+        <div class="words">
+          <p class="sky-label">3:00 am<span>Mehndi in Lahore</span></p>
+          <p class="caption">3 am. The mehndi is happening and your phone is face down.</p>
+        </div>
+        <div class="phone ghost" id="ghost-3"></div>
+      </section>
+      <section class="panel" id="panel-4">
+        <div class="words">
+          <p class="sky-label">9:00 am<span>Next morning</span></p>
+          <p class="caption">9 am. That was one day in the group chat.</p>
+        </div>
+        <div class="phone ghost" id="ghost-4"></div>
+      </section>
+    </div>
+    <p id="cue">Reply to keep going</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
